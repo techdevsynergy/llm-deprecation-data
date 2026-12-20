@@ -1,10 +1,11 @@
 {
-  "run_timestamp_utc": "2026-09-20T14:03:21Z",
+  "run_timestamp_utc": "2026-12-20T14:04:49Z",
   "user_agent": "LLMDeprecationCrawler/1.0 (compliance)",
   "sources": {
     "openai": [
       "https://developers.openai.com/api/docs/deprecations",
       "https://developers.openai.com/api/docs/models",
+      "https://developers.openai.com/api/docs/models/all",
       "https://developers.openai.com/api/docs/changelog"
     ],
     "anthropic": [
@@ -13,23 +14,23 @@
       "https://platform.claude.com/docs/en/release-notes/overview"
     ],
     "gemini": [
-      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions",
-      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/migrate",
+      "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "https://docs.cloud.google.com/gemini/platform/models/migrate",
       "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
-      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/google-models",
-      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/live-api",
-      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-5-flash",
-      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-flash",
-      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-1-pro",
-      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-1-flash-lite",
-      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-1-flash-lite-image",
-      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-1-flash-image",
-      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-pro-image",
-      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-pro",
-      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-flash",
-      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-flash-lite",
-      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-flash-image",
-      "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-flash-live-api"
+      "https://docs.cloud.google.com/gemini/platform/models/google-models",
+      "https://docs.cloud.google.com/gemini/platform/models/live-api",
+      "https://docs.cloud.google.com/gemini/platform/models/gemini/3-5-flash",
+      "https://docs.cloud.google.com/gemini/platform/models/gemini/3-flash",
+      "https://docs.cloud.google.com/gemini/platform/models/gemini/3-1-pro",
+      "https://docs.cloud.google.com/gemini/platform/models/gemini/3-1-flash-lite",
+      "https://docs.cloud.google.com/gemini/platform/models/gemini/3-1-flash-lite-image",
+      "https://docs.cloud.google.com/gemini/platform/models/gemini/3-1-flash-image",
+      "https://docs.cloud.google.com/gemini/platform/models/gemini/3-pro-image",
+      "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-pro",
+      "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-flash",
+      "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-flash-lite",
+      "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-flash-image",
+      "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-flash-live-api"
     ]
   },
   "url_results": [
@@ -42,12 +43,23 @@
       "fetched_via": "direct",
       "error": null,
       "robots_error": null,
-      "records_extracted": 84
+      "records_extracted": 40
     },
     {
       "provider": "openai",
       "url": "https://developers.openai.com/api/docs/models",
       "final_url": "https://developers.openai.com/api/docs/models",
+      "http_status": 200,
+      "fallback_url": null,
+      "fetched_via": "direct",
+      "error": null,
+      "robots_error": null,
+      "records_extracted": 0
+    },
+    {
+      "provider": "openai",
+      "url": "https://developers.openai.com/api/docs/models/all",
+      "final_url": "https://developers.openai.com/api/docs/models/all",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
@@ -75,7 +87,7 @@
       "fetched_via": "direct",
       "error": null,
       "robots_error": null,
-      "records_extracted": 33
+      "records_extracted": 38
     },
     {
       "provider": "anthropic",
@@ -101,19 +113,19 @@
     },
     {
       "provider": "gemini",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
       "error": null,
       "robots_error": null,
-      "records_extracted": 17
+      "records_extracted": 29
     },
     {
       "provider": "gemini",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/migrate",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/migrate",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/migrate",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/migrate",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
@@ -134,8 +146,8 @@
     },
     {
       "provider": "gemini",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/google-models",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/google-models",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/google-models",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/google-models",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
@@ -145,8 +157,8 @@
     },
     {
       "provider": "gemini",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/live-api",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/live-api",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/live-api",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/live-api",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
@@ -156,8 +168,8 @@
     },
     {
       "provider": "gemini",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-5-flash",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-5-flash",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/3-5-flash",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/gemini/3-5-flash",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
@@ -167,8 +179,8 @@
     },
     {
       "provider": "gemini",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-flash",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-flash",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/3-flash",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/gemini/3-flash",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
@@ -178,8 +190,8 @@
     },
     {
       "provider": "gemini",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-1-pro",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-1-pro",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/3-1-pro",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/gemini/3-1-pro",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
@@ -189,8 +201,8 @@
     },
     {
       "provider": "gemini",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-1-flash-lite",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-1-flash-lite",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/3-1-flash-lite",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/gemini/3-1-flash-lite",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
@@ -200,8 +212,8 @@
     },
     {
       "provider": "gemini",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-1-flash-lite-image",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-1-flash-lite-image",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/3-1-flash-lite-image",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/gemini/3-1-flash-lite-image",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
@@ -211,8 +223,8 @@
     },
     {
       "provider": "gemini",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-1-flash-image",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-1-flash-image",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/3-1-flash-image",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/gemini/3-1-flash-image",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
@@ -222,8 +234,8 @@
     },
     {
       "provider": "gemini",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-pro-image",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-pro-image",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/3-pro-image",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/gemini/3-pro-image",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
@@ -233,8 +245,8 @@
     },
     {
       "provider": "gemini",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-pro",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-pro",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-pro",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-pro",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
@@ -244,8 +256,8 @@
     },
     {
       "provider": "gemini",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-flash",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-flash",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-flash",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-flash",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
@@ -255,8 +267,8 @@
     },
     {
       "provider": "gemini",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-flash-lite",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-flash-lite",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-flash-lite",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-flash-lite",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
@@ -266,8 +278,8 @@
     },
     {
       "provider": "gemini",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-flash-image",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-flash-image",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-flash-image",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-flash-image",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
@@ -277,8 +289,8 @@
     },
     {
       "provider": "gemini",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-flash-live-api",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-flash-live-api",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-flash-live-api",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-flash-live-api",
       "http_status": 200,
       "fallback_url": null,
       "fetched_via": "direct",
@@ -287,7 +299,7 @@
       "records_extracted": 0
     }
   ],
-  "crawl_record_count": 134,
+  "crawl_record_count": 107,
   "crawl_records": [
     {
       "provider": "anthropic",
@@ -358,7 +370,7 @@
       "status": "retired",
       "deprecated_date": null,
       "sunset_date": "2025-10-28",
-      "replacement": "claude-sonnet-4-6",
+      "replacement": "claude-sonnet-5-5",
       "notes": "Crawled from https://platform.claude.com/docs/en/about-claude/model-deprecations: deprecated model lifecycle table."
     },
     {
@@ -367,7 +379,7 @@
       "status": "retired",
       "deprecated_date": null,
       "sunset_date": "2025-10-28",
-      "replacement": "claude-sonnet-4-6",
+      "replacement": "claude-sonnet-5-5",
       "notes": "Crawled from https://platform.claude.com/docs/en/about-claude/model-deprecations: deprecated model lifecycle table."
     },
     {
@@ -376,7 +388,7 @@
       "status": "retired",
       "deprecated_date": "2025-10-28",
       "sunset_date": "2026-02-19",
-      "replacement": "claude-sonnet-4-6",
+      "replacement": "claude-sonnet-5-5",
       "notes": "Crawled from https://platform.claude.com/docs/en/about-claude/model-deprecations: deprecated model lifecycle table."
     },
     {
@@ -403,7 +415,7 @@
       "status": "retired",
       "deprecated_date": null,
       "sunset_date": "2025-07-21",
-      "replacement": "claude-sonnet-4-6",
+      "replacement": "claude-sonnet-5-5",
       "notes": "Crawled from https://platform.claude.com/docs/en/about-claude/model-deprecations: deprecated model lifecycle table."
     },
     {
@@ -426,7 +438,25 @@
     },
     {
       "provider": "anthropic",
+      "model_id": "claude-fable-5-2",
+      "status": "active",
+      "deprecated_date": null,
+      "sunset_date": null,
+      "replacement": null,
+      "notes": "Crawled from https://platform.claude.com/docs/en/about-claude/model-deprecations: model status table."
+    },
+    {
+      "provider": "anthropic",
       "model_id": "claude-haiku-4-5-20251001",
+      "status": "active",
+      "deprecated_date": null,
+      "sunset_date": null,
+      "replacement": null,
+      "notes": "Crawled from https://platform.claude.com/docs/en/about-claude/model-deprecations: model status table."
+    },
+    {
+      "provider": "anthropic",
+      "model_id": "claude-haiku-5-5",
       "status": "active",
       "deprecated_date": null,
       "sunset_date": null,
@@ -480,6 +510,15 @@
     },
     {
       "provider": "anthropic",
+      "model_id": "claude-mythos-5-2",
+      "status": "active",
+      "deprecated_date": null,
+      "sunset_date": null,
+      "replacement": null,
+      "notes": "Crawled from https://platform.claude.com/docs/en/about-claude/model-deprecations: model status table."
+    },
+    {
+      "provider": "anthropic",
       "model_id": "claude-mythos-preview",
       "status": "deprecated",
       "deprecated_date": "2026-06-09",
@@ -508,11 +547,11 @@
     {
       "provider": "anthropic",
       "model_id": "claude-opus-4-5-20251101",
-      "status": "active",
-      "deprecated_date": null,
-      "sunset_date": null,
-      "replacement": null,
-      "notes": "Crawled from https://platform.claude.com/docs/en/about-claude/model-deprecations: model status table."
+      "status": "deprecated",
+      "deprecated_date": "2026-11-23",
+      "sunset_date": "2027-01-22",
+      "replacement": "claude-opus-5-5",
+      "notes": "Crawled from https://platform.claude.com/docs/en/about-claude/model-deprecations: deprecated model lifecycle table."
     },
     {
       "provider": "anthropic",
@@ -552,21 +591,30 @@
     },
     {
       "provider": "anthropic",
-      "model_id": "claude-sonnet-4-20250514",
-      "status": "retired",
-      "deprecated_date": "2026-04-14",
-      "sunset_date": "2026-06-15",
-      "replacement": "claude-sonnet-4-6",
-      "notes": "Crawled from https://platform.claude.com/docs/en/about-claude/model-deprecations: deprecated model lifecycle table."
-    },
-    {
-      "provider": "anthropic",
-      "model_id": "claude-sonnet-4-5-20250929",
+      "model_id": "claude-opus-5-5",
       "status": "active",
       "deprecated_date": null,
       "sunset_date": null,
       "replacement": null,
       "notes": "Crawled from https://platform.claude.com/docs/en/about-claude/model-deprecations: model status table."
+    },
+    {
+      "provider": "anthropic",
+      "model_id": "claude-sonnet-4-20250514",
+      "status": "retired",
+      "deprecated_date": "2026-04-14",
+      "sunset_date": "2026-06-15",
+      "replacement": "claude-sonnet-5-5",
+      "notes": "Crawled from https://platform.claude.com/docs/en/about-claude/model-deprecations: deprecated model lifecycle table."
+    },
+    {
+      "provider": "anthropic",
+      "model_id": "claude-sonnet-4-5-20250929",
+      "status": "retired",
+      "deprecated_date": "2026-09-30",
+      "sunset_date": "2026-11-30",
+      "replacement": "claude-sonnet-5-5",
+      "notes": "Crawled from https://platform.claude.com/docs/en/about-claude/model-deprecations: deprecated model lifecycle table."
     },
     {
       "provider": "anthropic",
@@ -587,13 +635,22 @@
       "notes": "Crawled from https://platform.claude.com/docs/en/about-claude/model-deprecations: model status table."
     },
     {
+      "provider": "anthropic",
+      "model_id": "claude-sonnet-5-5",
+      "status": "active",
+      "deprecated_date": null,
+      "sunset_date": null,
+      "replacement": null,
+      "notes": "Crawled from https://platform.claude.com/docs/en/about-claude/model-deprecations: model status table."
+    },
+    {
       "provider": "gemini",
       "model_id": "chat-bison",
       "status": "retired",
       "deprecated_date": null,
       "sunset_date": "2025-04-21",
       "replacement": "gemini-2.5-flash-lite",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "gemini",
@@ -602,7 +659,7 @@
       "deprecated_date": null,
       "sunset_date": "2025-04-21",
       "replacement": "gemini-2.5-flash-lite",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "gemini",
@@ -611,7 +668,7 @@
       "deprecated_date": null,
       "sunset_date": "2025-04-21",
       "replacement": "gemini-2.5-flash",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "gemini",
@@ -620,7 +677,7 @@
       "deprecated_date": null,
       "sunset_date": "2025-04-21",
       "replacement": "gemini-2.5-flash",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "gemini",
@@ -629,7 +686,7 @@
       "deprecated_date": null,
       "sunset_date": "2025-04-21",
       "replacement": "gemini-2.5-flash",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "gemini",
@@ -638,7 +695,7 @@
       "deprecated_date": null,
       "sunset_date": "2025-05-24",
       "replacement": "gemini-2.5-flash-lite",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "gemini",
@@ -647,7 +704,7 @@
       "deprecated_date": null,
       "sunset_date": "2025-09-24",
       "replacement": "gemini-2.5-flash-lite",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "gemini",
@@ -656,7 +713,7 @@
       "deprecated_date": null,
       "sunset_date": "2025-05-24",
       "replacement": "gemini-2.5-flash",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "gemini",
@@ -665,7 +722,7 @@
       "deprecated_date": null,
       "sunset_date": "2025-09-24",
       "replacement": "gemini-2.5-flash",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "gemini",
@@ -673,8 +730,8 @@
       "status": "retired",
       "deprecated_date": null,
       "sunset_date": "2026-06-01",
-      "replacement": "gemini-3.1-flash-lite",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "replacement": "gemini-3.5-flash-lite",
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "gemini",
@@ -682,8 +739,89 @@
       "status": "retired",
       "deprecated_date": null,
       "sunset_date": "2026-06-01",
-      "replacement": "gemini-3.1-flash-lite",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "replacement": "gemini-3.5-flash-lite",
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
+    },
+    {
+      "provider": "gemini",
+      "model_id": "imagegeneration@002",
+      "status": "retired",
+      "deprecated_date": null,
+      "sunset_date": "2026-06-30",
+      "replacement": "gemini-2.5-flash-image",
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
+    },
+    {
+      "provider": "gemini",
+      "model_id": "imagegeneration@003",
+      "status": "retired",
+      "deprecated_date": null,
+      "sunset_date": "2026-06-30",
+      "replacement": "gemini-2.5-flash-image",
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
+    },
+    {
+      "provider": "gemini",
+      "model_id": "imagegeneration@004",
+      "status": "retired",
+      "deprecated_date": null,
+      "sunset_date": "2026-06-30",
+      "replacement": "gemini-2.5-flash-image",
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
+    },
+    {
+      "provider": "gemini",
+      "model_id": "imagegeneration@005",
+      "status": "retired",
+      "deprecated_date": null,
+      "sunset_date": "2026-06-30",
+      "replacement": "gemini-2.5-flash-image",
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
+    },
+    {
+      "provider": "gemini",
+      "model_id": "imagegeneration@006",
+      "status": "retired",
+      "deprecated_date": null,
+      "sunset_date": "2026-06-30",
+      "replacement": "gemini-2.5-flash-image",
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
+    },
+    {
+      "provider": "gemini",
+      "model_id": "imagen-3.0-generate-001",
+      "status": "retired",
+      "deprecated_date": null,
+      "sunset_date": "2026-06-30",
+      "replacement": "gemini-2.5-flash-image",
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
+    },
+    {
+      "provider": "gemini",
+      "model_id": "imagen-3.0-generate-002",
+      "status": "retired",
+      "deprecated_date": null,
+      "sunset_date": "2026-06-30",
+      "replacement": "gemini-2.5-flash-image",
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
+    },
+    {
+      "provider": "gemini",
+      "model_id": "imagen-4.0-generate-001",
+      "status": "retired",
+      "deprecated_date": null,
+      "sunset_date": "2026-06-30",
+      "replacement": "gemini-2.5-flash-image",
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
+    },
+    {
+      "provider": "gemini",
+      "model_id": "imagen-4.0-ultra-generate-001",
+      "status": "retired",
+      "deprecated_date": null,
+      "sunset_date": "2026-06-30",
+      "replacement": "gemini-2.5-flash-image",
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "gemini",
@@ -692,7 +830,7 @@
       "deprecated_date": null,
       "sunset_date": "2025-09-24",
       "replacement": "gemini-2.5-flash-image",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "gemini",
@@ -701,7 +839,7 @@
       "deprecated_date": null,
       "sunset_date": "2025-04-21",
       "replacement": "gemini-2.5-flash-lite",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "gemini",
@@ -710,7 +848,7 @@
       "deprecated_date": null,
       "sunset_date": "2025-05-24",
       "replacement": "gemini-embedding-001",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "gemini",
@@ -719,7 +857,7 @@
       "deprecated_date": null,
       "sunset_date": "2025-04-21",
       "replacement": "gemini-embedding-001",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "gemini",
@@ -728,7 +866,7 @@
       "deprecated_date": null,
       "sunset_date": "2025-04-21",
       "replacement": "gemini-embedding-001",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "gemini",
@@ -737,330 +875,141 @@
       "deprecated_date": null,
       "sunset_date": "2025-05-24",
       "replacement": "gemini-embedding-001",
-      "notes": "Crawled from https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions: lifecycle table."
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
-      "provider": "openai",
-      "model_id": "babbage",
+      "provider": "gemini",
+      "model_id": "veo-2.0-generate-001",
       "status": "retired",
       "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "babbage-002",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
+      "sunset_date": "2026-06-30",
+      "replacement": "veo-3.1-generate-001",
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
+    },
+    {
+      "provider": "gemini",
+      "model_id": "veo-3.0-fast-generate-001",
+      "status": "retired",
+      "deprecated_date": null,
+      "sunset_date": "2026-06-30",
+      "replacement": "veo-3.1-fast-generate-001",
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
+    },
+    {
+      "provider": "gemini",
+      "model_id": "veo-3.0-generate-001",
+      "status": "retired",
+      "deprecated_date": null,
+      "sunset_date": "2026-06-30",
+      "replacement": "veo-3.1-generate-001",
+      "notes": "Crawled from https://docs.cloud.google.com/gemini/platform/models/model-versions: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "babbage-002",
+      "model_id": "gpt-4.1",
       "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2026-09-28",
-      "replacement": "gpt-5.6-terra",
+      "sunset_date": null,
+      "replacement": "gpt-6-luna",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "code-cushman-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2023-03-23",
-      "replacement": "gpt-4o",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "code-cushman-002",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2023-03-23",
-      "replacement": "gpt-4o",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "code-davinci-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2023-03-23",
-      "replacement": "gpt-4o",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "code-davinci-002",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "gpt-3.5-turbo-instruct",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "code-davinci-edit-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "gpt-4o",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "code-search-ada-code-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "text-embedding-3-small",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "code-search-ada-text-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "text-embedding-3-small",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "code-search-babbage-code-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "text-embedding-3-small",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "code-search-babbage-text-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "text-embedding-3-small",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "codex-mini-latest",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2026-02-12",
-      "replacement": "gpt-5-codex-mini",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "dall-e-2",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2026-05-12",
-      "replacement": "gpt-image-2",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "dall-e-3",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2026-05-12",
-      "replacement": "gpt-image-2",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "davinci",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "davinci-002",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "davinci-002",
+      "model_id": "gpt-4.1-2025-04-14",
       "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2026-09-28",
-      "replacement": "gpt-5.6-terra",
+      "sunset_date": null,
+      "replacement": "gpt-6-luna",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "gpt-3.5-turbo-0301",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-09-13",
-      "replacement": "gpt-3.5-turbo",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "gpt-3.5-turbo-0613",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-09-13",
-      "replacement": "gpt-3.5-turbo",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "gpt-3.5-turbo-1106",
+      "model_id": "gpt-4.1-mini",
       "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2026-09-28",
-      "replacement": "gpt-5.6-terra",
+      "sunset_date": null,
+      "replacement": "gpt-6-luna",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "gpt-3.5-turbo-16k-0613",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-09-13",
-      "replacement": "gpt-3.5-turbo",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "gpt-3.5-turbo-instruct",
+      "model_id": "gpt-4.1-mini-2025-04-14",
       "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2026-09-28",
-      "replacement": "gpt-5.6-terra",
+      "sunset_date": null,
+      "replacement": "gpt-6-luna",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "gpt-4-0125-preview",
-      "status": "retired",
+      "model_id": "gpt-4o",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2026-03-26",
-      "replacement": "gpt-5 or gpt-4.1",
+      "sunset_date": null,
+      "replacement": "gpt-6-luna",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "gpt-4-0314",
-      "status": "retired",
+      "model_id": "gpt-4o-2024-08-06",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2026-03-26",
-      "replacement": "gpt-5 or gpt-4.1",
+      "sunset_date": null,
+      "replacement": "gpt-6-luna",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "gpt-4-1106-preview",
-      "status": "retired",
+      "model_id": "gpt-4o-2024-11-20",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2026-03-26",
-      "replacement": "gpt-5 or gpt-4.1",
+      "sunset_date": null,
+      "replacement": "gpt-6-luna",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "gpt-4-1106-vision-preview",
-      "status": "retired",
+      "model_id": "gpt-4o-audio",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2024-12-06",
-      "replacement": "gpt-4o",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "gpt-4-32k",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2025-06-06",
-      "replacement": "gpt-4o",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "gpt-4-32k-0314",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2025-06-06",
-      "replacement": "gpt-4o",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "gpt-4-32k-0613",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2025-06-06",
-      "replacement": "gpt-4o",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "gpt-4-turbo-preview",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2026-03-26",
-      "replacement": "gpt-5 or gpt-4.1",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "gpt-4-turbo-preview-completions",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2026-03-26",
-      "replacement": "gpt-5 or gpt-4.1",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "gpt-4-vision-preview",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-12-06",
-      "replacement": "gpt-4o",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "gpt-4.5-preview",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2025-07-14",
-      "replacement": "gpt-4.1",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "gpt-4o-audio-preview",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2026-05-07",
+      "sunset_date": null,
       "replacement": "gpt-audio-1.5",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "gpt-4o-audio-preview-2024-10-01",
-      "status": "retired",
+      "model_id": "gpt-4o-mini",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2025-10-10",
+      "sunset_date": null,
+      "replacement": "gpt-6-luna",
+      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
+    },
+    {
+      "provider": "openai",
+      "model_id": "gpt-4o-mini-2024-07-18",
+      "status": "deprecated",
+      "deprecated_date": null,
+      "sunset_date": null,
+      "replacement": "gpt-6-luna",
+      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
+    },
+    {
+      "provider": "openai",
+      "model_id": "gpt-4o-mini-audio",
+      "status": "deprecated",
+      "deprecated_date": null,
+      "sunset_date": null,
       "replacement": "gpt-audio-1.5",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "gpt-4o-mini-audio-preview",
-      "status": "retired",
+      "model_id": "gpt-4o-mini-realtime",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2026-05-07",
-      "replacement": "gpt-audio-mini",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "gpt-4o-mini-realtime-preview",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2026-05-07",
-      "replacement": "gpt-realtime-mini",
+      "sunset_date": null,
+      "replacement": "gpt-realtime-2.1-mini",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
@@ -1074,38 +1023,56 @@
     },
     {
       "provider": "openai",
-      "model_id": "gpt-4o-realtime-preview",
-      "status": "retired",
+      "model_id": "gpt-4o-mini-transcribe-2025-03-20",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2026-05-07",
-      "replacement": "gpt-realtime-1.5",
+      "sunset_date": null,
+      "replacement": "gpt-4o-mini-transcribe-2025-12-15",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "gpt-4o-realtime-preview-2024-10-01",
-      "status": "retired",
+      "model_id": "gpt-4o-mini-transcribe-2025-12-15",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2025-10-10",
-      "replacement": "gpt-realtime-1.5",
+      "sunset_date": null,
+      "replacement": "gpt-live-transcribe or gpt-transcribe",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "gpt-4o-realtime-preview-2024-12-17",
-      "status": "retired",
+      "model_id": "gpt-4o-mini-tts",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2026-05-07",
-      "replacement": "gpt-realtime-1.5",
+      "sunset_date": null,
+      "replacement": "gpt-realtime-2.1-mini",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "gpt-4o-realtime-preview-2025-06-03",
-      "status": "retired",
+      "model_id": "gpt-4o-mini-tts-2025-03-20",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2026-05-07",
-      "replacement": "gpt-realtime-1.5",
+      "sunset_date": null,
+      "replacement": "gpt-realtime-2.1-mini",
+      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
+    },
+    {
+      "provider": "openai",
+      "model_id": "gpt-4o-mini-tts-2025-12-15",
+      "status": "deprecated",
+      "deprecated_date": null,
+      "sunset_date": null,
+      "replacement": "gpt-realtime-2.1-mini",
+      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
+    },
+    {
+      "provider": "openai",
+      "model_id": "gpt-4o-realtime",
+      "status": "deprecated",
+      "deprecated_date": null,
+      "sunset_date": null,
+      "replacement": "gpt-realtime-2.1",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
@@ -1128,362 +1095,164 @@
     },
     {
       "provider": "openai",
-      "model_id": "gpt-5-2025-08-07",
+      "model_id": "gpt-5.1",
       "status": "deprecated",
       "deprecated_date": null,
       "sunset_date": null,
-      "replacement": "gpt-5.6-sol",
+      "replacement": "gpt-6.2-sol",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "gpt-5-mini-2025-08-07",
+      "model_id": "gpt-5.1-2025-11-13",
       "status": "deprecated",
       "deprecated_date": null,
       "sunset_date": null,
-      "replacement": "gpt-5.6-terra",
+      "replacement": "gpt-6.2-sol",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "gpt-5-nano-2025-08-07",
+      "model_id": "gpt-5.3-codex",
       "status": "deprecated",
       "deprecated_date": null,
       "sunset_date": null,
-      "replacement": "gpt-5.6-luna",
+      "replacement": "gpt-6.2-sol",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "gpt-5-pro-2025-10-06",
+      "model_id": "gpt-5.4-nano",
       "status": "deprecated",
       "deprecated_date": null,
       "sunset_date": null,
-      "replacement": "gpt-5.6-sol",
+      "replacement": "gpt-6-luna",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "gpt-5.2-chat-latest",
+      "model_id": "gpt-5.4-nano-2026-03-17",
       "status": "deprecated",
       "deprecated_date": null,
       "sunset_date": null,
-      "replacement": "gpt-5.6-sol",
+      "replacement": "gpt-6-luna",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "gpt-5.3-chat-latest",
+      "model_id": "gpt-5.5-cyber-preview",
       "status": "deprecated",
       "deprecated_date": null,
       "sunset_date": null,
-      "replacement": "gpt-5.6-sol",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "gpt-5.4-cyber",
-      "status": "deprecated",
-      "deprecated_date": null,
-      "sunset_date": null,
-      "replacement": "gpt-5.6-cyber",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "gpt-image-1-mini",
-      "status": "deprecated",
-      "deprecated_date": null,
-      "sunset_date": null,
-      "replacement": "gpt-image-2",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "gpt-image-1.5",
-      "status": "deprecated",
-      "deprecated_date": null,
-      "sunset_date": null,
-      "replacement": "gpt-image-2",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "o1-mini",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2025-10-27",
-      "replacement": "o4-mini",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "o1-preview",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2025-07-28",
-      "replacement": "o3",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "o3-2025-04-16",
-      "status": "deprecated",
-      "deprecated_date": null,
-      "sunset_date": null,
-      "replacement": "gpt-5.6-sol",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "o3-pro-2025-06-10",
-      "status": "deprecated",
-      "deprecated_date": null,
-      "sunset_date": null,
-      "replacement": "gpt-5.6-sol",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "sora-2",
-      "status": "deprecated",
-      "deprecated_date": null,
-      "sunset_date": "2026-09-24",
       "replacement": null,
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "sora-2-2025-10-06",
+      "model_id": "gpt-audio",
       "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2026-09-24",
-      "replacement": null,
+      "sunset_date": null,
+      "replacement": "gpt-audio-1.5",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "sora-2-2025-12-08",
+      "model_id": "gpt-audio-2025-08-28",
       "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2026-09-24",
-      "replacement": null,
+      "sunset_date": null,
+      "replacement": "gpt-audio-1.5",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "sora-2-pro",
+      "model_id": "gpt-audio-mini",
       "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2026-09-24",
-      "replacement": null,
+      "sunset_date": null,
+      "replacement": "gpt-audio-1.5",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "sora-2-pro-2025-10-06",
+      "model_id": "gpt-audio-mini-2025-12-15",
       "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2026-09-24",
-      "replacement": null,
+      "sunset_date": null,
+      "replacement": "gpt-audio-1.5",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "text-ada-001",
-      "status": "retired",
+      "model_id": "gpt-image-2",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "gpt-3.5-turbo-instruct",
+      "sunset_date": null,
+      "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "text-babbage-001",
-      "status": "retired",
+      "model_id": "gpt-image-2-2026-04-21",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "gpt-3.5-turbo-instruct",
+      "sunset_date": null,
+      "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "text-curie-001",
-      "status": "retired",
+      "model_id": "gpt-live-1",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "gpt-3.5-turbo-instruct",
+      "sunset_date": null,
+      "replacement": "gpt-live-1.1",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "text-davinci-001",
-      "status": "retired",
+      "model_id": "gpt-realtime",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "gpt-3.5-turbo-instruct",
+      "sunset_date": null,
+      "replacement": "gpt-realtime-2.1",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "text-davinci-002",
-      "status": "retired",
+      "model_id": "gpt-realtime-2",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "gpt-3.5-turbo-instruct",
+      "sunset_date": null,
+      "replacement": "gpt-realtime-2.1",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "text-davinci-003",
-      "status": "retired",
+      "model_id": "gpt-realtime-2025-08-28",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "gpt-3.5-turbo-instruct",
+      "sunset_date": null,
+      "replacement": "gpt-realtime-2.1",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "text-davinci-edit-001",
-      "status": "retired",
+      "model_id": "gpt-realtime-mini",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "gpt-4o",
+      "sunset_date": null,
+      "replacement": "gpt-realtime-2.1-mini",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
       "provider": "openai",
-      "model_id": "text-moderation-007",
-      "status": "retired",
+      "model_id": "gpt-realtime-mini-2025-12-15",
+      "status": "deprecated",
       "deprecated_date": null,
-      "sunset_date": "2025-10-27",
-      "replacement": "omni-moderation",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "text-moderation-latest",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2025-10-27",
-      "replacement": "omni-moderation",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "text-moderation-stable",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2025-10-27",
-      "replacement": "omni-moderation",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "text-search-ada-doc-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "text-embedding-3-small",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "text-search-ada-query-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "text-embedding-3-small",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "text-search-babbage-doc-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "text-embedding-3-small",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "text-search-babbage-query-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "text-embedding-3-small",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "text-search-curie-doc-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "text-embedding-3-small",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "text-search-curie-query-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "text-embedding-3-small",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "text-search-davinci-doc-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "text-embedding-3-small",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "text-search-davinci-query-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "text-embedding-3-small",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "text-similarity-ada-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "text-embedding-3-small",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "text-similarity-babbage-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "text-embedding-3-small",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "text-similarity-curie-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "text-embedding-3-small",
-      "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
-    },
-    {
-      "provider": "openai",
-      "model_id": "text-similarity-davinci-001",
-      "status": "retired",
-      "deprecated_date": null,
-      "sunset_date": "2024-01-04",
-      "replacement": "text-embedding-3-small",
+      "sunset_date": null,
+      "replacement": "gpt-realtime-2.1-mini",
       "notes": "Crawled from https://developers.openai.com/api/docs/deprecations: lifecycle table."
     },
     {
@@ -1498,19 +1267,19 @@
   ],
   "provider_summary": {
     "openai": {
-      "updated": 15,
-      "added": 2,
-      "unchanged": 97
+      "updated": 9,
+      "added": 27,
+      "unchanged": 105
     },
     "anthropic": {
-      "updated": 1,
-      "added": 7,
-      "unchanged": 31
+      "updated": 7,
+      "added": 5,
+      "unchanged": 32
     },
     "gemini": {
-      "updated": 0,
-      "added": 0,
-      "unchanged": 47
+      "updated": 5,
+      "added": 9,
+      "unchanged": 42
     }
   },
   "parse_warnings": []
